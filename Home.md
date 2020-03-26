@@ -1,9 +1,10 @@
-Welcome to the Angular-Guide wiki!
+Welcome to the Angular-Guide wiki! Lastupdated 2020
 
-**Prerequisites for Working with Angular Framework**
+## Prerequisites for Working with Angular Framework
 
-Install Nodejs
+### Install Nodejs
 
-Install Angular Cli:
-npm i -g @angular/cli
+### Install Angular Cli:
+
+`npm i -g @angular/cli`
 
