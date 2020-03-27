@@ -4,11 +4,11 @@ Components of the basic example of component directive
 
 ## 2. Structural Directives
 
-### ngFor
+### *ngFor
 
 Used to repeating the component
 
-### ngIf
+### *ngIf
 
 Used to display a component with condition
 
