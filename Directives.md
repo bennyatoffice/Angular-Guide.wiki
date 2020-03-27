@@ -8,6 +8,10 @@ Components of the basic example of component directive
 
 Used to repeating the component
 
+ex:
+
+*ngFor="let item of Items"
+
 ### *ngIf
 
 Used to display a component with condition
