@@ -19,3 +19,19 @@ Used to display a component with condition
 ## 3. Attribute Directives
 
 Used to change the attributes of a component with condition
+
+### [ngStyle]
+
+used to set style to element
+
+_ex:_
+
+`[ngStyle]="{'color':isOn === 'on' ? 'true' : 'false'}"`
+
+### [ngClass]
+
+used to set class to element
+
+_ex:_
+
+`[ngClass]="{'text-success':person.country === 'UK'}"`
