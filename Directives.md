@@ -1,8 +1,8 @@
-## Components Directives
+## 1. Components Directives
 
 Components of the basic example of component directive
 
-## Structural Directives
+## 2. Structural Directives
 
 ### ngFor
 
@@ -12,6 +12,6 @@ Used to repeating the component
 
 Used to display a component with condition
 
-## Attribute Directives
+## 3. Attribute Directives
 
 Used to change the attributes of a component with condition
