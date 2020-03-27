@@ -8,9 +8,9 @@ Components of the basic example of component directive
 
 Used to repeating the component
 
-ex:
+_ex:_
 
-*ngFor="let item of Items"
+`*ngFor="let item of Items"`
 
 ### *ngIf
 
