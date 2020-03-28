@@ -2,6 +2,28 @@
 
 Components of the basic example of component directive
 
+**_Basic Directive implementing file_**
+
+`<p appBasicHighlight> Basic Directive</p>`
+
+**_Building appBasicHighlight direcive_**
+
+`import {Directive, ElementRef, OnInit} from '@angular/core';`
+
+`@Directive({`
+`selector: '[appBasicHighlight ]'`
+`})`
+
+`export class BasicHighLIghtDirective implements OnInit {`
+
+`constructor(private elementRef: ElementRef){`
+`}`
+
+`onInit(){`
+`this.elementRef.nativeElement.style.backgroundColor = 'green';`
+  `}`
+`}`
+
 ## 2. Structural Directives
 
 ### *ngFor
