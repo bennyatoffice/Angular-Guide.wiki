@@ -47,7 +47,13 @@ In the above example path specified is relative.Relative path means it the path 
 `constructor(private route: ActivatedRoute) {}`
 
 `ngOnit() {`
+
 `  this.id = this.route.snapshot.params['id']`
+
+_In the above case if :id changed and we are already in the component the component will not refresh. we could instead use_
+
+`  this.id = this.route.params['id']`
+
 `}`
 
 
@@ -59,7 +65,7 @@ In the above example path specified is relative.Relative path means it the path 
 **_RouterLink_**
 `<a [RouterLink]="server/21445" [queryParams]="{allowEdit:1}" fragment="loading"></a>`
 
-**_tsFile_**
+**_tsFile to set queryparams_**
 
 
 `import { Router} from '@angular/router';`
@@ -71,4 +77,20 @@ In the above example path specified is relative.Relative path means it the path 
 `this.router.navigate(['/server',id,'edit'],{queryParams: {allowEdit:1},fragment: 'loading'})`
 
 `}`
+
+**_tsFile to get queryparams_**
+
+
+`import { ActivatedRoute } from '@angular/router';`
+
+`constructor(private route: ActivatedRoute) {}`
+
+`onLoadServer(id:number){`
+
+`this.route.snapshot.queryparams`
+
+`this.route.snapshot.fragment`
+
+`}`
+
 
