@@ -87,9 +87,9 @@ _In the above case if :id changed and we are already in the component the compon
 
 `onLoadServer(id:number){`
 
-`this.route.snapshot.queryparams`
+`this.route.snapshot.queryparams.subscribe()`
 
-`this.route.snapshot.fragment`
+`this.route.snapshot.fragment.subscribe()`
 
 `}`
 
