@@ -39,7 +39,7 @@ In the above example path specified is relative.Relative path means it the path 
 **_RouterLink_**
 `<a [RouterLink]="server/21445"></a>`
 
-**_tsFile_**
+**_tsFile to read the id_**
 
 
 `import { ActivatedRoute } from '@angular/router';`
@@ -50,4 +50,25 @@ In the above example path specified is relative.Relative path means it the path 
 `  this.id = this.route.snapshot.params['id']`
 `}`
 
+
+## Route with queryparams
+
+**_RouterModule_**
+`{path:"server/:id",component: servercomponent}`
+
+**_RouterLink_**
+`<a [RouterLink]="server/21445" [queryParams]="{allowEdit:1}" fragment="loading"></a>`
+
+**_tsFile_**
+
+
+`import { Router} from '@angular/router';`
+
+`constructor(private router: Router) {}`
+
+`onLoadServer(id:number){`
+
+`this.router.navigate(['/server',id,'edit'],{queryParams: {allowEdit:1},fragment: 'loading'})`
+
+`}`
 
